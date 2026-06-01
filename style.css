@@ -1,0 +1,29 @@
+body {
+    background-color: rgb(255, 96, 175);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    nav ul {
+        background-color: rgb(253, 212, 240);
+        width: fit-content;
+
+        list-style: none;
+    }
+    .ancora1 {
+        color: rgb(199, 66, 0);
+    }
+    .ancora2 {
+        color: rgb(255, 120, 67);
+    }
+    .ancora3 {
+        color: #fff;
+    }
+    .ancora4 {
+        color: rgb(253, 128, 205);
+    }
+    .ancora5 {
+        color: rgb(173, 6, 123);
+    }
+}
+
